@@ -1,0 +1,1604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Summit IGDTUW 2025 | Igniting Innovation, Empowering Women Entrepreneurs</title>
+    <meta name="description" content="Join E-Summit IGDTUW 2025 - A premier entrepreneurship summit for women innovators and changemakers. Experience inspiring talks, workshops, and networking opportunities.">
+    <meta name="keywords" content="E-Summit, IGDTUW, 2025, Women Entrepreneurs, Innovation, Startup, Tech, Entrepreneurship">
+    <meta property="og:title" content="E-Summit IGDTUW 2025 | Igniting Innovation">
+    <meta property="og:description" content="Join E-Summit IGDTUW 2025 - A premier entrepreneurship summit for women innovators and changemakers.">
+    <meta property="og:image" content="images/og-image.jpg">
+    <meta property="og:url" content="https://esummit.igdtuw.ac.in">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <meta name="theme-color" content="#0A0A0A">
+</head>
+<body class="home-page">
+    <!-- Gold Particles Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Music Player -->
+    <div class="music-player">
+        <button id="musicToggle" class="music-btn">
+            <i class="fas fa-music"></i>
+            <span class="music-text">Play Music</span>
+        </button>
+        <audio id="bgMusic" loop>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+    <!-- Canvas for background animation -->
+    <canvas id="stars"></canvas>
+    
+    <!-- Page Transition Overlay -->
+    <div class="page-transition"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar static-nav">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo-gold.png" alt="E-Summit 2025" class="logo-img">
+                <span class="logo-text">E-SUMMIT <span class="highlight">2025</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="index.html#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="index.html#events" class="nav-link" data-section="events">Events</a></li>
+                <li><a href="index.html#speakers" class="nav-link" data-section="speakers">Speakers</a></li>
+                <li><a href="index.html#sponsors" class="nav-link" data-section="sponsors">Sponsors</a></li>
+                <li><a href="index.html#contact" class="nav-link" data-section="contact">Contact</a></li>
+                <li class="nav-divider"></li>
+                <li class="nav-auth">
+                    <a href="login.html" class="nav-link btn-outline-gold btn-sm" data-section="login">Login</a>
+                    <a href="register.html" class="btn btn-gold btn-sm">Register</a>
+                </li>
+            </ul>
+            <button class="hamburger" aria-label="Menu">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Title -->
+    <div class="main-title">
+        <h1>E-SUMMIT IGDTUW 2025</h1>
+    </div>
+
+    <!-- Hero Section with Black & Gold Theme -->
+    <section id="home" class="hero">
+        <!-- Video Background -->
+        <div class="video-background">
+            <div class="video-fallback"></div>
+            <video autoplay muted loop playsinline>
+                <source src="https://www.instagram.com/reel/DPlEZI1CIq6/embed" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+        
+        <!-- Hero Content -->
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-text" data-aos="fade-up" data-aos-duration="1000">
+                    <h1 class="hero-title">E-SUMMIT <span class="highlight">2025</span></h1>
+                    <h2 class="hero-subtitle">IGDTUW</h2>
+                    <p class="tagline">Igniting Innovation. Empowering Women Entrepreneurs.</p>
+                    <div class="hero-buttons">
+                        <a href="register.html" class="btn btn-gold btn-lg">
+                            <span>Register Now</span>
+                            <div class="btn-shine"></div>
+                        </a>
+                        <a href="#events" class="btn btn-outline-gold btn-lg smooth-scroll">
+                            <span>View Events</span>
+                            <div class="btn-shine"></div>
+                        </a>
+                    </div>
+                    
+                    <!-- Stats Counter -->
+                    <div class="stats-counter" data-aos="fade-up" data-aos-delay="400">
+                        <div class="stat-item">
+                            <span class="counter counter-attendees">1500</span>
+                            <span class="stat-label">Attendees</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="counter counter-speakers">50</span>
+                            <span class="stat-label">Speakers</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="counter counter-workshops">20</span>
+                            <span class="stat-label">Workshops</span>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="scroll-indicator" data-aos="fade-up" data-aos-delay="600">
+                <a href="#about" class="smooth-scroll">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                    <div class="scroll-text">Scroll Down</div>
+                </a>
+            </div>
+            </div>
+        </div>
+        
+        <!-- Floating Elements -->
+        <div class="floating-elements">
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+            <div class="circle circle-3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title scroll-glow">
+                <span class="highlight">About E-Summit IGDTUW 2025</span>
+            </h2>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right" data-aos-duration="1000">
+                    <h3>Empowering Women in Entrepreneurship & Technology</h3>
+                    <p>E-Summit IGDTUW 2025 is the flagship entrepreneurial event organized by the Entrepreneurship Cell of Indira Gandhi Delhi Technical University for Women. Our mission is to foster innovation, encourage entrepreneurial thinking, and provide a platform for women to showcase their ideas to the world.</p>
+                    
+                    <div class="key-points">
+                        <div class="key-point">
+                            <i class="fas fa-lightbulb"></i>
+                            <div>
+                                <h4>Vision</h4>
+                                <p>To be the premier platform for women entrepreneurs to connect, learn, and grow in the startup ecosystem.</p>
+                            </div>
+                        </div>
+                        <div class="key-point">
+                            <i class="fas fa-bullseye"></i>
+                            <div>
+                                <h4>Mission</h4>
+                                <p>Empower women through entrepreneurship education, mentorship, and access to funding opportunities.</p>
+                            </div>
+                        </div>
+                        <div class="key-point">
+                            <i class="fas fa-trophy"></i>
+                            <div>
+                                <h4>Objectives</h4>
+                                <p>Inspire innovation, provide networking opportunities, and bridge the gender gap in entrepreneurship.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#register" class="btn btn-gold">
+                        <span>Join Us Now</span>
+                        <div class="btn-shine"></div>
+                    </a>
+                </div>
+                
+                <div class="about-media" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="media-container">
+                        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="E-Summit IGDTUW" class="about-image">
+                        <div class="stats-overlay">
+                            <div class="stat">
+                                <span class="stat-number" data-count="50">0</span>+
+                                <span class="stat-label">Speakers</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" data-count="100">0</span>+
+                                <span class="stat-label">Startups</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" data-count="5000">0</span>+
+                                <span class="stat-label">Attendees</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="gold-particles" id="about-particles"></div>
+    </section>
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About <span class="highlight">E-Summit 2025</span></h2>
+            <p class="section-subtitle">Igniting Innovation. Empowering Women Entrepreneurs.</p>
+            
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <p>E-Summit 2025, presented by E-Cell IGDTUW, is a celebration of innovation, entrepreneurship, and leadership. As one of Delhi's most anticipated entrepreneurial events, we bring together visionaries, industry leaders, and aspiring entrepreneurs for an immersive experience.</p>
+                    
+                    <div class="divider"></div>
+                    
+                    <div class="stats-grid">
+                        <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                            <div class="stat-number">2000+</div>
+                            <div class="stat-label">Attendees</div>
+                        </div>
+                        <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Speakers</div>
+                        </div>
+                        <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                            <div class="stat-number">30+</div>
+                            <div class="stat-label">Workshops</div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="20">0</div>
+                        <div class="stat-label">Workshops</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="section events-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title scroll-glow">
+                    <span class="highlight">Events & Workshops</span>
+                </h2>
+                <p class="section-subtitle">Engaging sessions designed to inspire, educate, and connect</p>
+            </div>
+            
+            <div class="events-tabs">
+                <div class="event-filter">
+                <button class="filter-btn active" data-filter="all">All Events</button>
+                <button class="filter-btn" data-filter="workshops">Workshops</button>
+                <button class="filter-btn" data-filter="competitions">Competitions</button>
+                <button class="filter-btn" data-filter="talks">Talks</button>
+            </div>
+                
+                <div class="tab-content">
+                    <div class="events-grid">
+                        <!-- Workshop 1 -->
+                        <div class="event-card" data-type="workshops" data-aos="fade-up">
+                            <div class="event-image">
+                                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87" alt="AI Workshop">
+                                <div class="event-date">
+                                    <span class="date-day">15</span>
+                                    <span class="date-month">NOV</span>
+                                </div>
+                            </div>
+                            <div class="event-details">
+                                <span class="event-category">Workshop</span>
+                                <h3>AI & Machine Learning</h3>
+                                <p>Learn the fundamentals of AI and ML with hands-on projects and real-world applications.</p>
+                                <div class="event-meta">
+                                    <span><i class="far fa-clock"></i> 10:00 AM - 4:00 PM</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> Main Hall</span>
+                                </div>
+                                <a href="#" class="btn btn-gold">Register Now</a>
+                            </div>
+                        </div>
+
+                        <!-- Competition 1 -->
+                        <div class="event-card" data-type="competitions" data-aos="fade-up" data-aos-delay="100">
+                            <div class="event-image">
+                                <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998" alt="Hackathon">
+                                <div class="event-date">
+                                    <span class="date-day">16</span>
+                                    <span class="date-month">NOV</span>
+                                </div>
+                            </div>
+                            <div class="event-details">
+                                <span class="event-category">Competition</span>
+                                <h3>24-Hour Hackathon</h3>
+                                <p>Build innovative solutions to real-world problems and compete for exciting prizes.</p>
+                                <div class="event-meta">
+                                    <span><i class="far fa-clock"></i> 9:00 AM - 9:00 AM</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> Tech Lab</span>
+                                </div>
+                                <a href="#" class="btn btn-gold">Register Now</a>
+                            </div>
+                        </div>
+
+                        <!-- Talk 1 -->
+                        <div class="event-card" data-type="talks" data-aos="fade-up" data-aos-delay="200">
+                            <div class="event-image">
+                                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c" alt="Startup Talk">
+                                <div class="event-date">
+                                    <span class="date-day">17</span>
+                                    <span class="date-month">NOV</span>
+                                </div>
+                            </div>
+                            <div class="event-details">
+                                <span class="event-category">Talk</span>
+                                <h3>Startup Funding 101</h3>
+                                <p>Learn from successful entrepreneurs about securing funding for your startup.</p>
+                                <div class="event-meta">
+                                    <span><i class="far fa-clock"></i> 2:00 PM - 4:00 PM</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> Conference Room</span>
+                                </div>
+                                <a href="#" class="btn btn-gold">Register Now</a>
+                            </div>
+                        </div>
+
+                        <!-- Workshop 2 -->
+                        <div class="event-card" data-type="workshops" data-aos="fade-up" data-aos-delay="300">
+                            <div class="event-image">
+                                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692" alt="UI/UX Workshop">
+                                <div class="event-date">
+                                    <span class="date-day">18</span>
+                                    <span class="date-month">NOV</span>
+                                </div>
+                            </div>
+                            <div class="event-details">
+                                <span class="event-category">Workshop</span>
+                                <h3>UI/UX Design Masterclass</h3>
+                                <p>Master the principles of user-centered design and create stunning interfaces.</p>
+                                <div class="event-meta">
+                                    <span><i class="far fa-clock"></i> 11:00 AM - 5:00 PM</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> Design Studio</span>
+                                </div>
+                                <a href="#" class="btn btn-gold">Register Now</a>
+                            </div>
+                        </div>
+                                <div class="event-details">
+                                    <h3 class="event-title">AI & Machine Learning Bootcamp</h3>
+                                    <div class="event-meta">
+                                        <span><i class="far fa-clock"></i> 10:00 AM - 4:00 PM</span>
+                                        <span><i class="fas fa-map-marker-alt"></i> Main Auditorium</span>
+                                    </div>
+                                    <p class="event-description">Hands-on workshop on building and deploying machine learning models with Python and TensorFlow.</p>
+                                    <div class="event-footer">
+                                        <a href="#register" class="btn btn-gold btn-sm">
+                                            <span>Register Now</span>
+                                            <div class="btn-shine"></div>
+                                        </a>
+                                        <a href="#" class="event-link learn-more-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="event-back">
+                                <h3 class="event-title">AI & Machine Learning Bootcamp</h3>
+                                <div class="event-full-details">
+                                    <p><i class="fas fa-calendar-day"></i> <strong>Date:</strong> November 15, 2024</p>
+                                    <p><i class="far fa-clock"></i> <strong>Time:</strong> 10:00 AM - 4:00 PM</p>
+                                    <p><i class="fas fa-map-marker-alt"></i> <strong>Venue:</strong> Main Auditorium, IGDTUW</p>
+                                    <p><i class="fas fa-user-tie"></i> <strong>Instructor:</strong> Dr. Priya Sharma</p>
+                                    <div class="event-description-full">
+                                        <h4>About the Workshop:</h4>
+                                        <p>This intensive workshop will take you through the fundamentals of AI and Machine Learning using Python. You'll learn how to build, train, and deploy machine learning models using popular libraries like TensorFlow and scikit-learn. The workshop includes hands-on coding exercises and real-world projects.</p>
+                                        <h4>What You'll Learn:</h4>
+                                        <ul>
+                                            <li>Introduction to AI and Machine Learning</li>
+                                            <li>Data preprocessing and visualization</li>
+                                            <li>Building and training ML models</li>
+                                            <li>Model evaluation and optimization</li>
+                                            <li>Deployment of ML models</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="event-actions">
+                                    <a href="#register" class="btn btn-gold">
+                                        <span>Register Now</span>
+                                        <div class="btn-shine"></div>
+                                    </a>
+                                    <button class="btn btn-outline-gold back-btn">Back to Front</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Event 2 -->
+                        <div class="event-card" data-type="talks" data-aos="fade-up" data-aos-delay="150">
+                            <div class="event-front">
+                                <div class="event-image">
+                                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Startup Funding">
+                                    <div class="event-date">
+                                        <span class="date-day">16</span>
+                                        <span class="date-month">NOV</span>
+                                    </div>
+                                    <div class="event-category">Talk</div>
+                                </div>
+                                <div class="event-details">
+                                    <h3 class="event-title">Startup Funding & Investment Strategies</h3>
+                                    <div class="event-meta">
+                                        <span><i class="far fa-clock"></i> 2:00 PM - 4:00 PM</span>
+                                        <span><i class="fas fa-map-marker-alt"></i> Conference Hall A</span>
+                                    </div>
+                                    <p class="event-description">Learn from successful entrepreneurs and investors about securing funding for your startup.</p>
+                                    <div class="event-footer">
+                                        <a href="#register" class="btn btn-gold btn-sm">
+                                            <span>Register Now</span>
+                                            <div class="btn-shine"></div>
+                                        </a>
+                                        <a href="#" class="event-link learn-more-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="event-back">
+                                <h3 class="event-title">Startup Funding & Investment Strategies</h3>
+                                <div class="event-full-details">
+                                    <p><i class="fas fa-calendar-day"></i> <strong>Date:</strong> November 16, 2024</p>
+                                    <p><i class="far fa-clock"></i> <strong>Time:</strong> 2:00 PM - 4:00 PM</p>
+                                    <p><i class="fas fa-map-marker-alt"></i> <strong>Venue:</strong> Conference Hall A, IGDTUW</p>
+                                    <p><i class="fas fa-user-tie"></i> <strong>Speaker:</strong> Ananya Kapoor, CEO, GreenTech Innovations</p>
+                                    <div class="event-description-full">
+                                        <h4>About the Talk:</h4>
+                                        <p>Join us for an insightful session with Ananya Kapoor, a pioneer in sustainable technology and social entrepreneurship. Learn the secrets of securing funding for your startup from someone who has successfully raised multiple funding rounds.</p>
+                                        <h4>Key Takeaways:</h4>
+                                        <ul>
+                                            <li>Understanding different types of funding options</li>
+                                            <li>Crafting the perfect pitch deck</li>
+                                            <li>Valuation strategies for early-stage startups</li>
+                                            <li>Negotiation tactics with investors</li>
+                                            <li>Building long-term relationships with investors</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="event-actions">
+                                    <a href="#register" class="btn btn-gold">
+                                        <span>Register Now</span>
+                                        <div class="btn-shine"></div>
+                                    </a>
+                                    <button class="btn btn-outline-gold back-btn">Back to Front</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Event 3 -->
+                        <div class="event-card" data-type="competitions" data-aos="fade-up" data-aos-delay="200">
+                            <div class="event-front">
+                                <div class="event-image">
+                                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Hackathon">
+                                    <div class="event-date">
+                                        <span class="date-day">17</span>
+                                        <span class="date-month">NOV</span>
+                                    </div>
+                                    <div class="event-category">Competition</div>
+                                </div>
+                                <div class="event-details">
+                                    <h3 class="event-title">48-Hour Hackathon Challenge</h3>
+                                    <div class="event-meta">
+                                        <span><i class="far fa-clock"></i> 9:00 AM (Day 1) - 9:00 PM (Day 2)</span>
+                                        <span><i class="fas fa-map-marker-alt"></i> Innovation Lab</span>
+                                    </div>
+                                    <p class="event-description">A 48-hour coding marathon to build innovative solutions for real-world problems.</p>
+                                    <div class="event-footer">
+                                        <a href="#register" class="btn btn-gold btn-sm">
+                                            <span>Register Now</span>
+                                            <div class="btn-shine"></div>
+                                        </a>
+                                        <a href="#" class="event-link learn-more-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="event-back">
+                                <h3 class="event-title">48-Hour Hackathon Challenge</h3>
+                                <div class="event-full-details">
+                                    <p><i class="fas fa-calendar-day"></i> <strong>Date:</strong> November 17-18, 2024</p>
+                                    <p><i class="far fa-clock"></i> <strong>Time:</strong> 9:00 AM (Day 1) - 9:00 PM (Day 2)</p>
+                                    <p><i class="fas fa-map-marker-alt"></i> <strong>Venue:</strong> Innovation Lab, IGDTUW</p>
+                                    <p><i class="fas fa-trophy"></i> <strong>Prize Pool:</strong> ₹5,00,000+</p>
+                                    <div class="event-description-full">
+                                        <h4>About the Hackathon:</h4>
+                                        <p>Join us for an intense 48-hour coding marathon where you'll work in teams to build innovative solutions for real-world challenges. This is your chance to showcase your skills, learn new technologies, and network with industry professionals.</p>
+                                        <h4>Prizes:</h4>
+                                        <ul>
+                                            <li>1st Prize: ₹2,00,000 + Incubation Support</li>
+                                            <li>2nd Prize: ₹1,50,000 + Mentorship</li>
+                                            <li>3rd Prize: ₹1,00,000 + Goodies</li>
+                                            <li>Best Women-Led Team: ₹50,000</li>
+                                        </ul>
+                                        <h4>Themes:</h4>
+                                        <ul>
+                                            <li>Sustainable Technology</li>
+                                            <li>Healthcare Innovation</li>
+                                            <li>Financial Inclusion</li>
+                                            <li>Education Technology</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="event-actions">
+                                    <a href="#register" class="btn btn-gold">
+                                        <span>Register Now</span>
+                                        <div class="btn-shine"></div>
+                                    </a>
+                                    <button class="btn btn-outline-gold back-btn">Back to Front</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Event 4 -->
+                        <div class="event-card" data-type="workshops" data-aos="fade-up" data-aos-delay="250">
+                            <div class="event-front">
+                                <div class="event-image">
+                                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="UI/UX Design">
+                                    <div class="event-date">
+                                        <span class="date-day">18</span>
+                                        <span class="date-month">NOV</span>
+                                    </div>
+                                    <div class="event-category">Workshop</div>
+                                </div>
+                                <div class="event-details">
+                                    <h3 class="event-title">UI/UX Design Masterclass</h3>
+                                    <div class="event-meta">
+                                        <span><i class="far fa-clock"></i> 11:00 AM - 3:00 PM</span>
+                                        <span><i class="fas fa-map-marker-alt"></i> Design Studio</span>
+                                    </div>
+                                    <p class="event-description">Learn the principles of user-centered design and create stunning interfaces.</p>
+                                    <div class="event-footer">
+                                        <a href="#register" class="btn btn-gold btn-sm">
+                                            <span>Register Now</span>
+                                            <div class="btn-shine"></div>
+                                        </a>
+                                        <a href="#" class="event-link learn-more-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="event-back">
+                                <h3 class="event-title">UI/UX Design Masterclass</h3>
+                                <div class="event-full-details">
+                                    <p><i class="fas fa-calendar-day"></i> <strong>Date:</strong> November 18, 2024</p>
+                                    <p><i class="far fa-clock"></i> <strong>Time:</strong> 11:00 AM - 3:00 PM</p>
+                                    <p><i class="fas fa-map-marker-alt"></i> <strong>Venue:</strong> Design Studio, IGDTUW</p>
+                                    <p><i class="fas fa-user-tie"></i> <strong>Instructor:</strong> Riya Malhotra, Lead Designer at DesignHub</p>
+                                    <div class="event-description-full">
+                                        <h4>About the Workshop:</h4>
+                                        <p>This masterclass will take you through the complete UI/UX design process, from user research to high-fidelity prototypes. Learn industry-standard tools and techniques used by professional designers.</p>
+                                        <h4>What You'll Learn:</h4>
+                                        <ul>
+                                            <li>User research and persona development</li>
+                                            <li>Information architecture and wireframing</li>
+                                            <li>Visual design principles and tools (Figma, Adobe XD)</li>
+                                            <li>Prototyping and user testing</li>
+                                            <li>Building a design portfolio</li>
+                                        </ul>
+                                        <h4>Who Should Attend:</h4>
+                                        <ul>
+                                            <li>Aspiring UI/UX designers</li>
+                                            <li>Developers who want to understand design</li>
+                                            <li>Product managers and entrepreneurs</li>
+                                            <li>Anyone interested in digital product design</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="event-actions">
+                                    <a href="#register" class="btn btn-gold">
+                                        <span>Register Now</span>
+                                        <div class="btn-shine"></div>
+                                    </a>
+                                    <button class="btn btn-outline-gold back-btn">Back to Front</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="event-filters" data-aos="fade-up" data-aos-delay="250">
+                <button class="event-filter-btn active" data-filter="all">All Events</button>
+                <button class="event-filter-btn" data-filter="workshops">Workshops</button>
+                <button class="event-filter-btn" data-filter="competitions">Competitions</button>
+                <button class="event-filter-btn" data-filter="talks">Talks</button>
+            </div>
+
+            <div class="text-center mt-5" data-aos="fade-up" data-aos-delay="300">
+                <a href="#events" class="btn btn-outline-gold btn-lg view-all-events">
+                    <span>View All Events</span>
+                    <div class="btn-shine"></div>
+                </a>
+            </div>
+            
+            <!-- Event Filter Buttons -->
+            <div class="event-filters" data-aos="fade-up" data-aos-delay="200">
+                <button class="event-filter-btn active" data-filter="all">All Events</button>
+                <button class="event-filter-btn" data-filter="workshops">Workshops</button>
+                <button class="event-filter-btn" data-filter="competitions">Competitions</button>
+                <button class="event-filter-btn" data-filter="talks">Talks</button>
+            </div>
+        </div>
+        <div class="gold-particles" id="events-particles"></div>
+    </section>
+    <section id="events" class="section">
+        <div class="container">
+            <h2 class="section-title">Our Events</h2>
+            <p class="section-subtitle">From idea-stage hackathons to inspiring guest talks — a glimpse of our events that brings together innovators, creators, and entrepreneurs.</p>
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Ideathon</h3>
+                    <p>A 24-hour ideathon to brainstorm and pitch innovative solutions.</p>
+                    <a href="#" class="event-link">Read More →</a>
+                </div>
+                <div class="event-card">
+                    <div class="event-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>The Case Conqueror</h3>
+                    <p>Nationwide Case Study Challenge powered by Unstop.</p>
+                    <a href="#" class="event-link">Read More →</a>
+                </div>
+                <div class="event-card">
+                    <div class="event-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Drishti IAS</h3>
+                    <p>Inspiring sessions from startup founders and industry leaders sharing their journeys and insights.</p>
+                    <a href="#" class="event-link">Read More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Speakers Section -->
+    <section id="speakers" class="section speakers-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title scroll-glow">
+                    <span class="highlight">Meet Our Visionary Speakers</span>
+                </h2>
+                <p class="section-subtitle">Hear from industry leaders and successful entrepreneurs who are shaping the future</p>
+            </div>
+            
+            <div class="speakers-grid">
+                <!-- Speaker 1 -->
+                <div class="speaker-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="speaker-image">
+                        <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Speaker Name">
+                        <div class="speaker-social">
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h3 class="speaker-name">Dr. Priya Sharma</h3>
+                        <p class="speaker-title">Founder, TechFemme</p>
+                        <p class="speaker-bio">Leading expert in AI and women in tech, with over 15 years of experience in the industry.</p>
+                    </div>
+                </div>
+
+                <!-- Speaker 2 -->
+                <div class="speaker-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="speaker-image">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Speaker Name">
+                        <div class="speaker-social">
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h3 class="speaker-name">Ananya Kapoor</h3>
+                        <p class="speaker-title">CEO, GreenTech Innovations</p>
+                        <p class="speaker-bio">Pioneer in sustainable technology and social entrepreneurship.</p>
+                    </div>
+                </div>
+
+                <!-- Speaker 3 -->
+                <div class="speaker-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="speaker-image">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Speaker Name">
+                        <div class="speaker-social">
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h3 class="speaker-name">Dr. Meera Patel</h3>
+                        <p class="speaker-title">CTO, HealthTech Solutions</p>
+                        <p class="speaker-bio">Leading expert in healthcare technology and innovation.</p>
+                    </div>
+                </div>
+
+                <!-- Speaker 4 -->
+                <div class="speaker-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="speaker-image">
+                        <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Speaker Name">
+                        <div class="speaker-social">
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h3 class="speaker-name">Riya Malhotra</h3>
+                        <p class="speaker-title">Founder, EduGrow</p>
+                        <p class="speaker-bio">Education technology entrepreneur and advocate for accessible learning.</p>
+                    </div>
+                </div>
+
+                <!-- Speaker 5 -->
+                <div class="speaker-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="speaker-image">
+                        <img src="https://randomuser.me/api/portraits/women/51.jpg" alt="Speaker Name">
+                        <div class="speaker-social">
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h3 class="speaker-name">Dr. Nandini Gupta</h3>
+                        <p class="speaker-title">Professor, IIT Delhi</p>
+                        <p class="speaker-bio">Expert in artificial intelligence and machine learning applications.</p>
+                    </div>
+                </div>
+
+                <!-- Speaker 6 -->
+                <div class="speaker-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="speaker-image">
+                        <img src="https://randomuser.me/api/portraits/women/29.jpg" alt="Speaker Name">
+                        <div class="speaker-social">
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h3 class="speaker-name">Kavya Singh</h3>
+                        <p class="speaker-title">Founder, Finovate</p>
+                        <p class="speaker-bio">Fintech entrepreneur revolutionizing digital payments in India.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5" data-aos="fade-up" data-aos-delay="300">
+                <a href="#" class="btn btn-outline-gold btn-lg">
+                    <span>View All Speakers</span>
+                    <div class="btn-shine"></div>
+                </a>
+            </div>
+        </div>
+        <div class="gold-particles" id="speakers-particles"></div>
+    </section>
+    <section id="speakers" class="section speakers-section">
+        <div class="particles-speakers" id="particles-speakers"></div>
+        <div class="container">
+            <h2 class="section-title">Our <span class="highlight">Speakers</span></h2>
+            <p class="section-subtitle">Hear from industry leaders and visionaries shaping the future of technology and entrepreneurship</p>
+            
+            <div class="speakers-grid">
+                <!-- Speaker 1 -->
+                <div class="speaker-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="speaker-image">
+                        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Dr. Neeta Awasthy">
+                        <div class="speaker-overlay">
+                            <p class="speaker-bio">With over 15 years in academic leadership, Dr. Awasthy champions women in tech and innovation.</p>
+                            <div class="speaker-social">
+                                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Dr. Neeta Awasthy</h3>
+                    <p class="speaker-title">Dean, IGDTUW</p>
+                    <p class="speaker-topic">"Empowering women entrepreneurs through innovation."</p>
+                </div>
+                
+                <!-- Speaker 2 -->
+                <div class="speaker-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="speaker-image">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rahul Sharma">
+                        <div class="speaker-overlay">
+                            <p class="speaker-bio">Serial entrepreneur with 3 successful exits. Currently leading a deep-tech AI startup.</p>
+                            <div class="speaker-social">
+                                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Rahul Sharma</h3>
+                    <p class="speaker-title">Founder & CEO, TechNova</p>
+                    <p class="speaker-topic">"Scaling startups in the AI-first world."</p>
+                </div>
+                
+                <!-- Speaker 3 -->
+                <div class="speaker-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="speaker-image">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Priya Patel">
+                        <div class="speaker-overlay">
+                            <p class="speaker-bio">Leading investment in women-led tech startups across South Asia.</p>
+                            <div class="speaker-social">
+                                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Priya Patel</h3>
+                    <p class="speaker-title">Partner, VentureCatalyst</p>
+                    <p class="speaker-topic">"The future of funding in emerging markets."</p>
+                </div>
+                
+                <!-- Speaker 4 -->
+                <div class="speaker-card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="speaker-image">
+                        <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Arjun Mehta">
+                        <div class="speaker-overlay">
+                            <p class="speaker-bio">Blockchain architect and Web3 pioneer building decentralized solutions.</p>
+                            <div class="speaker-social">
+                                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Arjun Mehta</h3>
+                    <p class="speaker-title">CTO, ChainLabs</p>
+                    <p class="speaker-topic">"Web3: The next evolution of the internet."</p>
+                </div>
+                
+                <!-- Speaker 5 -->
+                <div class="speaker-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="speaker-image">
+                        <img src="https://randomuser.me/api/portraits/women/28.jpg" alt="Ananya Gupta">
+                        <div class="speaker-overlay">
+                            <p class="speaker-bio">Award-winning product leader with expertise in AI/ML applications.</p>
+                            <div class="speaker-social">
+                                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Ananya Gupta</h3>
+                    <p class="speaker-title">Head of Product, DeepMind</p>
+                    <p class="speaker-topic">"Ethical AI for social impact."</p>
+                </div>
+                
+                <!-- Speaker 6 -->
+                <div class="speaker-card" data-aos="fade-up" data-aos-delay="350">
+                    <div class="speaker-image">
+                        <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Vikram Joshi">
+                        <div class="speaker-overlay">
+                            <p class="speaker-bio">Ex-Googler building sustainable tech solutions for emerging markets.</p>
+                            <div class="speaker-social">
+                                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Vikram Joshi</h3>
+                    <p class="speaker-title">Founder, GreenTech Innovations</p>
+                    <p class="speaker-topic">"Tech for sustainable development."</p>
+                </div>
+                
+                <!-- View More Button -->
+                <div class="view-more-container" data-aos="fade-up" data-aos-delay="400">
+                    <a href="#all-speakers" class="view-more-btn">
+                        <span>View All Speakers</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Riya Mehta">
+                        <div class="speaker-social">
+                            <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <h3>Riya Mehta</h3>
+                    <p class="speaker-title">Founder, BloomTech</p>
+                    <p class="speaker-topic">"Breaking barriers in AI entrepreneurship."</p>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Ananya Singh">
+                        <div class="speaker-social">
+                            <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <h3>Ananya Singh</h3>
+                    <p class="speaker-title">CEO, GreenLoop</p>
+                    <p class="speaker-topic">"Building sustainability through startups."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sponsors Section -->
+    <section id="sponsors" class="section sponsors-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title scroll-glow">
+                    <span class="highlight">Our Sponsors & Partners</span>
+                </h2>
+                <p class="section-subtitle">We're grateful to our sponsors and partners for their generous support</p>
+            </div>
+
+            <div class="sponsors-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="platinum">Platinum</button>
+                    <button class="tab-btn" data-tab="gold">Gold</button>
+                    <button class="tab-btn" data-tab="silver">Silver</button>
+                    <button class="tab-btn" data-tab="partners">Partners</button>
+                </div>
+
+                <div class="tab-content">
+                    <!-- Platinum Sponsors -->
+                    <div class="sponsors-carousel active" data-category="platinum">
+                        <div class="sponsor-slide">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Microsoft_logo.svg/1280px-Microsoft_logo.svg.png" alt="Microsoft">
+                            </div>
+                            <div class="sponsor-info">
+                                <h3>Microsoft</h3>
+                                <p>Empowering every person and every organization on the planet to achieve more.</p>
+                                <a href="#" class="sponsor-link">Visit Website <i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <div class="sponsor-slide">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Google_%22G%22_Logo.svg/1200px-Google_%22G%22_Logo.svg.png" alt="Google">
+                            </div>
+                            <div class="sponsor-info">
+                                <h3>Google</h3>
+                                <p>Organizing the world's information and making it universally accessible and useful.</p>
+                                <a href="#" class="sponsor-link">Visit Website <i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gold Sponsors -->
+                    <div class="sponsors-carousel" data-category="gold">
+                        <div class="sponsor-slide">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Intel_logo_%282006-2020%29.svg/1280px-Intel_logo_%282006-2020%29.svg.png" alt="Intel">
+                            </div>
+                            <div class="sponsor-info">
+                                <h3>Intel</h3>
+                                <p>Creating world-changing technology that enriches the lives of every person on earth.</p>
+                                <a href="#" class="sponsor-link">Visit Website <i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <div class="sponsor-slide">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/IBM_logo.svg/1280px-IBM_logo.svg.png" alt="IBM">
+                            </div>
+                            <div class="sponsor-info">
+                                <h3>IBM</h3>
+                                <p>Leading the way in AI, quantum computing, and hybrid cloud solutions.</p>
+                                <a href="#" class="sponsor-link">Visit Website <i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Silver Sponsors -->
+                    <div class="sponsors-carousel" data-category="silver">
+                        <div class="sponsor-slide">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Adobe_Photoshop_CC_icon.svg/1200px-Adobe_Photoshop_CC_icon.svg.png" alt="Adobe">
+                            </div>
+                            <div class="sponsor-info">
+                                <h3>Adobe</h3>
+                                <p>Changing the world through digital experiences.</p>
+                                <a href="#" class="sponsor-link">Visit Website <i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <div class="sponsor-slide">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/1280px-Google_2015_logo.svg.png" alt="Google Cloud">
+                            </div>
+                            <div class="sponsor-info">
+                                <h3>Google Cloud</h3>
+                                <p>Transforming business with Google's cloud technology.</p>
+                                <a href="#" class="sponsor-link">Visit Website <i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Partners -->
+                    <div class="sponsors-carousel" data-category="partners">
+                        <div class="sponsor-slide">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Atlassian_logo_%282019%29.svg/1280px-Atlassian_logo_%282019%29.svg.png" alt="Atlassian">
+                            </div>
+                            <div class="sponsor-info">
+                                <h3>Atlassian</h3>
+                                <p>Helping teams work better together with our collaboration tools.</p>
+                                <a href="#" class="sponsor-link">Visit Website <i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <div class="sponsor-slide">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/2048px-Octicons-mark-github.png" alt="GitHub">
+                            </div>
+                            <div class="sponsor-info">
+                                <h3>GitHub</h3>
+                                <p>Where the world builds software.</p>
+                                <a href="#" class="sponsor-link">Visit Website <i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="carousel-arrow prev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="carousel-dots"></div>
+                    <button class="carousel-arrow next">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="text-center mt-5" data-aos="fade-up">
+                <p class="mb-4">Interested in becoming a sponsor?</p>
+                <a href="#contact" class="btn btn-outline-gold btn-lg">
+                    <span>Become a Sponsor</span>
+                    <div class="btn-shine"></div>
+                </a>
+            </div>
+        </div>
+        <div class="gold-particles" id="sponsors-particles"></div>
+    <script src="js/particles.min.js"></script>
+    <script src="js/transitions.js"></script>
+    <script src="js/events.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof AOS !== 'undefined') {
+                AOS.init({
+                    duration: 800,
+                    easing: 'ease-in-out',
+                    once: true,
+                    mirror: false
+                });
+            }
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const targetId = this.getAttribute('href');
+                    
+                    // Skip if it's a different page anchor
+                    if (targetId.startsWith('http') || targetId.startsWith('mailto:')) {
+                        return;
+                    }
+                    
+                    // If it's a different page, let the default behavior handle it
+                    if (!targetId.startsWith('#')) {
+                        return;
+                    }
+                    
+                    e.preventDefault();
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80, // Account for fixed header
+                            behavior: 'smooth'
+                        });
+                        
+                        // Update URL without page reload
+                        history.pushState(null, null, targetId);
+                    }
+                });
+            });
+
+            // Handle page transitions for internal links
+            document.querySelectorAll('a[href^="/"], a[href^="./"]').forEach(link => {
+                // Skip anchor links and external links
+                if (link.getAttribute('href').startsWith('#') || 
+                    (link.hostname && link.hostname !== window.location.hostname)) {
+                    return;
+                }
+                
+                link.addEventListener('click', function(e) {
+                    // Don't prevent default for anchor links on the same page
+                    if (this.getAttribute('href').startsWith('#')) return;
+                    
+                    e.preventDefault();
+                    const href = this.getAttribute('href');
+                    
+                    // Add fade out class to body
+                    document.body.classList.add('fade-out');
+                    
+                    // Wait for fade out animation to complete
+                    setTimeout(() => {
+                        window.location.href = href;
+                    }, 500);
+                });
+            });
+
+            // Update active nav link on scroll
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            function updateActiveNavLink() {
+                let current = '';
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    
+                    if (pageYOffset >= sectionTop - 200) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('data-section') === current) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+            
+            // Run once on load
+            updateActiveNavLink();
+            
+            // Add scroll event listener
+            window.addEventListener('scroll', updateActiveNavLink);
+
+            // Mobile menu toggle
+            const hamburger = document.querySelector('.hamburger');
+            const navLinksContainer = document.querySelector('.nav-links');
+            
+            if (hamburger && navLinksContainer) {
+                hamburger.addEventListener('click', function() {
+                    this.classList.toggle('active');
+                    navLinksContainer.classList.toggle('active');
+                });
+                
+                // Close menu when clicking a nav link on mobile
+                document.querySelectorAll('.nav-links a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        hamburger.classList.remove('active');
+                        navLinksContainer.classList.remove('active');
+                    });
+                });
+            }
+            
+            // Back to top button
+            const backToTop = document.createElement('a');
+            backToTop.href = '#';
+            backToTop.className = 'back-to-top';
+            backToTop.innerHTML = '<i class="fas fa-arrow-up"></i>';
+            backToTop.setAttribute('aria-label', 'Back to top');
+            document.body.appendChild(backToTop);
+            
+            // Show/hide back to top button
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    backToTop.classList.add('show');
+                } else {
+                    backToTop.classList.remove('show');
+                }
+            });
+        });
+    </script>
+    <section id="sponsors" class="section sponsors-section">
+        <div class="gold-particles" id="sponsors-particles"></div>
+        <div class="gold-shimmer"></div>
+        
+        <div class="container">
+            <h2 class="section-title">Our <span class="highlight">Sponsors</span> & <span class="highlight">Partners</span></h2>
+            <p class="section-subtitle">Empowering innovation through collaboration</p>
+            
+            <div class="sponsors-grid">
+                <!-- Title Sponsor -->
+                <div class="sponsor-tier" data-aos="fade-up">
+                    <h3 class="tier-title">Title <span class="highlight">Sponsor</span></h3>
+                    <div class="sponsor-logos">
+                        <div class="sponsor-logo-container">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft" class="sponsor-img">
+                                <div class="sponsor-overlay">
+                                    <span>Microsoft</span>
+                                    <small>Title Sponsor</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Platinum Sponsors -->
+                <div class="sponsor-tier" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="tier-title">Platinum <span class="highlight">Partners</span></h3>
+                    <div class="sponsor-logos">
+                        <div class="sponsor-logo-container">
+                            <div class="sponsor-logo">
+                                <img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_light_color_272x92dp.png" alt="Google" class="sponsor-img">
+                                <div class="sponsor-overlay">
+                                    <span>Google</span>
+                                    <small>Platinum Partner</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sponsor-logo-container">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon" class="sponsor-img">
+                                <div class="sponsor-overlay">
+                                    <span>Amazon</span>
+                                    <small>Platinum Partner</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gold Sponsors -->
+                <div class="sponsor-tier" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="tier-title">Gold <span class="highlight">Partners</span></h3>
+                    <div class="sponsor-logos">
+                        <div class="sponsor-logo-container">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Adobe_Creative_Cloud_logo_2020.svg" alt="Adobe" class="sponsor-img">
+                                <div class="sponsor-overlay">
+                                    <span>Adobe</span>
+                                    <small>Gold Partner</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sponsor-logo-container">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Deloitte.svg" alt="Deloitte" class="sponsor-img">
+                                <div class="sponsor-overlay">
+                                    <span>Deloitte</span>
+                                    <small>Gold Partner</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sponsor-logo-container">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM" class="sponsor-img">
+                                <div class="sponsor-overlay">
+                                    <span>IBM</span>
+                                    <small>Gold Partner</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Silver Sponsors -->
+                <div class="sponsor-tier" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="tier-title">Silver <span class="highlight">Partners</span></h3>
+                    <div class="sponsor-logos">
+                        <div class="sponsor-logo-container">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Intel_Logo.svg" alt="Intel" class="sponsor-img">
+                                <div class="sponsor-overlay">
+                                    <span>Intel</span>
+                                    <small>Silver Partner</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sponsor-logo-container">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/SAP-Logo.png" alt="SAP" class="sponsor-img">
+                                <div class="sponsor-overlay">
+                                    <span>SAP</span>
+                                    <small>Silver Partner</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sponsor-logo-container">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Cisco_logo_blue_2016.svg" alt="Cisco" class="sponsor-img">
+                                <div class="sponsor-overlay">
+                                    <span>Cisco</span>
+                                    <small>Silver Partner</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Community Partners -->
+                <div class="sponsor-tier" data-aos="fade-up" data-aos-delay="400">
+                    <h3 class="tier-title">Community <span class="highlight">Partners</span></h3>
+                    <div class="sponsor-logos">
+                        <div class="sponsor-logo-container">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" alt="GitHub" class="sponsor-img">
+                                <div class="sponsor-overlay">
+                                    <span>GitHub</span>
+                                    <small>Community Partner</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sponsor-logo-container">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/WordPress_blue_logo.svg" alt="WordPress" class="sponsor-img">
+                                <div class="sponsor-overlay">
+                                    <span>WordPress</span>
+                                    <small>Community Partner</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sponsor-logo-container">
+                            <div class="sponsor-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Logo_of_Google_Developers.svg" alt="Google Developers" class="sponsor-img">
+                                <div class="sponsor-overlay">
+                                    <span>Google Developers</span>
+                                    <small>Community Partner</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Become a Sponsor Button -->
+                <div class="become-sponsor" data-aos="fade-up" data-aos-delay="500">
+                    <a href="#contact" class="sponsor-cta">
+                        <span>Become a Sponsor</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="sponsor-tile ecell-igdtuw">
+                    <div class="ecell-content">
+                        <div class="ecell-logo">
+                            <i class="fab fa-instagram fa-3x" style="color: #E1306C; margin-bottom: 15px;"></i>
+                        </div>
+                        <h3>Organized by E-Cell IGDTUW</h3>
+                        <p>Empowering the next generation of women entrepreneurs</p>
+                        <div class="social-links">
+                            <a href="https://www.instagram.com/ecell.igdtuw/" target="_blank" class="btn-sponsor">
+                                <i class="fab fa-instagram"></i> Follow Us
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sponsor-tier community">
+                    <h3>Community <span class="highlight">Partners</span></h3>
+                    <div class="sponsor-logos">
+                        <div class="sponsor-logo-container">
+                            <div class="sponsor-logo">
+                                <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" style="max-height: 60px;">
+                                <div class="sponsor-hover">
+                                    <h4>GitHub</h4>
+                                    <p>Where the world builds software</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sponsor-logo-container">
+                            <div class="sponsor-logo">
+                                <img src="https://dev-to-uploads.s3.amazonaws.com/uploads/logos/resized_logo_UQww2soKuUsjaOGNB38o.png" alt="Dev.to" style="max-height: 50px;">
+                                <div class="sponsor-hover">
+                                    <h4>Dev.to</h4>
+                                    <p>Where programmers share ideas</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sponsor-logo-container">
+                            <div class="sponsor-logo">
+                                <img src="https://res.cloudinary.com/practicaldev/image/fetch/s--_XIBJj4x--/c_fill,f_auto,fl_progressive,h_320,q_auto,w_320/https://dev-to-uploads.s3.amazonaws.com/uploads/organization/logo/1/1f9b2a9a-1a8f-4c4f-8a5a-5f5f5f5f5f5f.png" alt="Devpost" style="max-height: 50px;">
+                                <div class="sponsor-hover">
+                                    <h4>Devpost</h4>
+                                    <p>Where developers and companies connect</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+                   CONTACT SECTION
+    ============================================ -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title scroll-glow">
+                    <span class="highlight">Get In Touch</span>
+                </h2>
+                <p class="section-subtitle">Have questions or want to collaborate? Reach out to us!</p>
+                <div class="gold-divider"></div>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>IGDTUW, Kashmere Gate, New Delhi - 110006</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email Us</h3>
+                            <p><a href="mailto:esummit@igdtuw.ac.in" class="contact-link">esummit@igdtuw.ac.in</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Call Us</h3>
+                            <p><a href="tel:+911123456789" class="contact-link">+91 11 2345 6789</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" class="social-icon" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" class="social-icon" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form" data-aos="fade-left">
+                    <form id="contactForm" class="form">
+                        <div class="form-group">
+                            <div class="input-wrapper">
+                                <i class="fas fa-user input-icon"></i>
+                                <input type="text" id="name" name="name" class="form-control" placeholder="Your Name" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class="input-wrapper">
+                                <i class="fas fa-envelope input-icon"></i>
+                                <input type="email" id="email" name="email" class="form-control" placeholder="Your Email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class="input-wrapper">
+                                <i class="fas fa-tag input-icon"></i>
+                                <input type="text" id="subject" name="subject" class="form-control" placeholder="Subject" required>
+                                <input type="text" id="subject" name="subject" required>
+                                <label for="subject">Subject</label>
+                                <span class="input-highlight"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="input-group">
+                                <textarea id="message" name="message" rows="4" required></textarea>
+                                <label for="message">Your Message</label>
+                                <span class="input-highlight"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-gold">
+                                <span>Send Message</span>
+                                <div class="btn-shine"></div>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Google Map Section -->
+            <div class="map-section" data-aos="fade-up">
+                <div class="section-header">
+                    <h3 class="section-subtitle">Find Us On Map</h3>
+                    <div class="gold-divider"></div>
+                </div>
+                
+                <div class="map-wrap" data-aos="fade-up">
+                    <div class="map-label">📍 IGDTUW Campus</div>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.769138865276!2d77.26862347495087!3d28.677267582399946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfb30fbb9d7a9%3A0x31e801ceec9bca91!2sIndira%20Gandhi%20Delhi%20Technical%20University%20for%20Women!5e0!3m2!1sen!2sin!4v1695732012984!5m2!1sen!2sin"
+                        width="100%" height="340"
+                        style="border:0; border-radius:12px; box-shadow:0 8px 30px rgba(0,0,0,0.6);" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+        <div class="gold-particles" id="contact-particles"></div>
+                   FOOTER
+    ============================================ -->
+    <footer class="site-footer">
+        <div class="footer-divider">
+            <span class="divider-line"></span>
+            <i class="fas fa-star"></i>
+            <span class="divider-line"></span>
+        </div>
+        
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about" data-aos="fade-up" data-aos-delay="100">
+                    <div class="footer-logo">
+                        <img src="https://www.igdtuw.ac.in/images/igdtuw_logo.png" alt="IGDTUW Logo">
+                        <h3>E-Summit 2025</h3>
+                    </div>
+                    <p class="footer-description">Empowering the next generation of women entrepreneurs through innovation, collaboration, and leadership.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/ecell.igdtuw/" target="_blank" class="social-icon" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/ecell-igdtuw" target="_blank" class="social-icon" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://twitter.com/ecell_igdtuw" target="_blank" class="social-icon" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://www.facebook.com/ecell.igdtuw/" target="_blank" class="social-icon" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links" data-aos="fade-up" data-aos-delay="150">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-menu">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#events">Events</a></li>
+                        <li><a href="#speakers">Speakers</a></li>
+                        <li><a href="#sponsors">Sponsors</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links" data-aos="fade-up" data-aos-delay="200">
+                    <h4 class="footer-title">Events</h4>
+                    <ul class="footer-menu">
+                        <li><a href="#">Startup Pitch</a></li>
+                        <li><a href="#">Workshops</a></li>
+                        <li><a href="#">Panel Discussions</a></li>
+                        <li><a href="#">Networking</a></li>
+                        <li><a href="#">Hackathons</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter" data-aos="fade-up" data-aos-delay="250">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p>Subscribe to get updates about the event</p>
+                    <form class="newsletter-form">
+                        <div class="newsletter-input">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit" class="newsletter-btn">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> contact@esummit.igdtuw.ac.in</p>
+                        <p><i class="fas fa-phone-alt"></i> +91 98765 43210</p>
+                        <p><i class="fas fa-map-marker-alt"></i> IGDTUW, Kashmere Gate, Delhi - 110006</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom" data-aos="fade-up" data-aos-delay="300">
+                <div class="footer-credits">
+                    <p class="copyright">© 2025 E-Summit IGDTUW | All Rights Reserved</p>
+                    <p class="credits">Designed with <i class="fas fa-heart"></i> by <a href="https://www.instagram.com/ecell.igdtuw/" target="_blank">E-Cell IGDTUW</a></p>
+    
+    <!-- Page Transition Overlay -->
+    <div class="page-transition-overlay"></div>
+    
+    <!-- Scripts -->
+    <script src="js/particles.min.js"></script>
+    <script src="js/transitions.js"></script>
+    <script src="js/events.js"></script>
+    <script src="js/event-filter.js"></script>
+    <script src="js/counters.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            mirror: false
+        });
+    </script>
+</body>
+</html>

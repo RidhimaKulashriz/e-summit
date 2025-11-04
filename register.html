@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | E-Summit IGDTUW 2025 — Igniting Innovation, Empowering Women Entrepreneurs</title>
+    <meta name="description" content="Create your E-Summit 2025 account to join innovators and changemakers at IGDTUW.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <meta name="theme-color" content="#0A0A0A">
+    <style>
+        /* Preloader Styles */
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #0A0A0A;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.8s ease, visibility 0.8s ease;
+        }
+
+        .preloader.fade-out {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .preloader-logo {
+            width: 150px;
+            height: 150px;
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            transform: scale(0.8);
+            animation: logoAppear 1s 0.5s forwards;
+            background: url('../images/logo-gold.png') no-repeat center;
+            background-size: contain;
+        }
+
+        @keyframes logoAppear {
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .loading-bar {
+            width: 250px;
+            height: 3px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 3px;
+            overflow: hidden;
+            position: relative;
+            margin-top: 2rem;
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+        }
+
+        .loading-progress {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 0;
+            background: linear-gradient(90deg, var(--gold-primary), var(--gold-secondary));
+            animation: loading 2.5s ease-in-out forwards;
+        }
+
+        @keyframes loading {
+            0% { width: 0; box-shadow: 0 0 15px var(--gold-primary); }
+            30% { width: 50%; box-shadow: 0 0 20px var(--gold-primary); }
+            70% { width: 80%; box-shadow: 0 0 25px var(--gold-primary); }
+            100% { width: 100%; box-shadow: 0 0 30px var(--gold-primary); }
+        }
+
+        /* Gold Particles Background */
+        #particles-js {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            background: radial-gradient(ellipse at bottom, #0A0A0A 0%, #000000 100%);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(135deg, var(--gold-primary), var(--gold-secondary));
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--gold-secondary);
+        }
+
+        /* Gold Glow Effect */
+        @keyframes goldGlow {
+            0% { box-shadow: 0 0 5px rgba(212, 175, 55, 0.5); }
+            50% { box-shadow: 0 0 20px rgba(212, 175, 55, 0.8); }
+            100% { box-shadow: 0 0 5px rgba(212, 175, 55, 0.5); }
+        }
+    </style>
+</head>
+<body class="auth-page">
+    <!-- Gold Particles Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Page Transition Overlay -->
+    <div class="page-transition"></div>
+    
+    <!-- Vignette Overlay -->
+    <div class="vignette-overlay"></div>
+    
+    <!-- Back to Home -->
+    <a href="index.html" class="back-to-home">
+        <i class="fas fa-arrow-left"></i>
+        <span>Back to Home</span>
+    </a>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo-white.png" alt="E-Summit 2025" class="logo-img">
+                <span class="logo-text">E-SUMMIT <span class="year">2025</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#events" class="nav-link">Events</a></li>
+                <li><a href="index.html#speakers" class="nav-link">Speakers</a></li>
+                <li><a href="index.html#sponsors" class="nav-link">Sponsors</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                <li class="nav-divider"></li>
+                <li class="nav-auth">
+                    <a href="login.html" class="nav-link">Login</a>
+                    <a href="register.html" class="btn btn-gold btn-sm active">Register</a>
+                </li>
+            </ul>
+            <button class="hamburger" aria-label="Menu">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Main Content -->
+    <main class="auth-container">
+        <div class="auth-wrapper" data-aos="fade-up" data-aos-duration="1000">
+            <div class="auth-form-container">
+                <div class="auth-card">
+                    <div class="auth-header">
+                        <h1>Create Account</h1>
+                        <p>Join E-Summit 2025 and be part of the innovation revolution</p>
+                    </div>
+
+                    <!-- Event Info Card (Hidden by default, shown when coming from event registration) -->
+                    <div id="eventInfoCard" class="event-info-card" style="display: none;" data-aos="fade-up" data-aos-delay="200">
+                        <div class="event-info-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div class="event-info-content">
+                            <h4>Registering for: <span id="eventTitle"></span></h4>
+                            <p id="eventDate"></p>
+                            <p id="eventTime"></p>
+                        </div>
+                    </div>
+
+                    <form id="registerForm" class="auth-form">
+                        <!-- Hidden input to store event data -->
+                        <input type="hidden" id="eventData">
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-user input-icon"></i>
+                                    <input type="text" id="firstName" name="firstName" class="form-control" required>
+                                </div>
+                                <div class="error-message" id="firstNameError"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-user input-icon"></i>
+                                    <input type="text" id="lastName" name="lastName" class="form-control" required>
+                                </div>
+                                <div class="error-message" id="lastNameError"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-envelope input-icon"></i>
+                                <input type="email" id="email" name="email" class="form-control" required>
+                            </div>
+                            <div class="error-message" id="emailError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-phone input-icon"></i>
+                                <input type="tel" id="phone" name="phone" class="form-control" required>
+                            </div>
+                            <div class="error-message" id="phoneError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="college">College/Institution</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-university input-icon"></i>
+                                <input type="text" id="college" name="college" class="form-control" required>
+                            </div>
+                            <div class="error-message" id="collegeError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-lock input-icon"></i>
+                                <input type="password" id="password" name="password" class="form-control" required>
+                                <button type="button" class="password-toggle" data-target="password">
+                                    <i class="far fa-eye"></i>
+                                </button>
+                            </div>
+                            <div class="password-strength" id="passwordStrength">
+                                <div class="strength-bar"></div>
+                                <span class="strength-text">Password Strength: <span>Weak</span></span>
+                            </div>
+                            <div class="error-message" id="passwordError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-lock input-icon"></i>
+                                <input type="password" id="confirmPassword" name="confirmPassword" class="form-control" required>
+                                <button type="button" class="password-toggle" data-target="confirmPassword">
+                                    <i class="far fa-eye"></i>
+                                </button>
+                            </div>
+                            <div class="error-message" id="confirmPasswordError"></div>
+                        </div>
+
+                        <div class="form-group form-check">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">I agree to the <a href="terms.html" target="_blank">Terms of Service</a> and <a href="privacy.html" target="_blank">Privacy Policy</a></label>
+                            <div class="error-message" id="termsError"></div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>Create Account</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+
+                        <div class="auth-divider">
+                            <span>or sign up with</span>
+                        </div>
+                        
+                        <div class="social-login">
+                            <a href="#" class="social-btn google">
+                                <i class="fab fa-google"></i>
+                            </a>
+                            <a href="#" class="social-btn github">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="social-btn linkedin">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </div>
+
+                        <div class="auth-footer">
+                            Already have an account? <a href="login.html">Sign In</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="auth-image-container">
+                <div class="auth-image-overlay"></div>
+                <div class="auth-image-content">
+                    <div class="auth-quote" data-aos="fade-up" data-aos-delay="300">
+                        <h2>Join the Innovation Revolution</h2>
+                        <p>Be part of E-Summit 2025 and connect with like-minded innovators and entrepreneurs.</p>
+                        <a href="#" class="btn btn-outline-gold mt-3">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+    
+    <!-- Success Toast -->
+    <div class="toast-container">
+        <div class="toast" id="successToast">
+            <div class="toast-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <div class="toast-message">
+                <h4>Success!</h4>
+                <p>Registration successful. Welcome to E-Summit 2025!</p>
+            </div>
+            <button class="toast-close">&times;</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <img src="images/logo-gold.png" alt="E-Summit 2025" class="footer-logo">
+                    <p>E-Summit IGDTUW 2025 is a platform for aspiring entrepreneurs and innovators to learn, connect, and grow in the world of technology and business.</p>
+                    <div class="footer-newsletter">
+                        <h4>Subscribe to our newsletter</h4>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email address">
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="index.html#about"><i class="fas fa-chevron-right"></i> About</a></li>
+                        <li><a href="index.html#events"><i class="fas fa-chevron-right"></i> Events</a></li>
+                        <li><a href="index.html#speakers"><i class="fas fa-chevron-right"></i> Speakers</a></li>
+                        <li><a href="index.html#sponsors"><i class="fas fa-chevron-right"></i> Sponsors</a></li>
+                        <li><a href="index.html#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> IGDTUW, Kashmere Gate, Delhi - 110006, India</li>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> contact@esummitigdtuw.in</li>
+                        <li><i class="fas fa-clock"></i> Mon - Fri: 10:00 AM - 6:00 PM</li>
+                    </ul>
+                    <div class="emergency-contact">
+                        <h4>Emergency Contact</h4>
+                        <p><i class="fas fa-phone-alt"></i> +91 98765 43211</p>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Our Journey</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link" title="Discord"><i class="fab fa-discord"></i></a>
+                    </div>
+                    <div class="app-download">
+                        <h4>Download Our App</h4>
+                        <div class="app-buttons">
+                            <a href="#" class="app-btn">
+                                <i class="fab fa-apple"></i>
+                                <span>Download on the<br><strong>App Store</strong></span>
+                            </a>
+                            <a href="#" class="app-btn">
+                                <i class="fab fa-google-play"></i>
+                                <span>Get it on<br><strong>Google Play</strong></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 E-Summit IGDTUW. All Rights Reserved.</p>
+                <div class="footer-legal">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-of-service.html">Terms of Service</a>
+                    <a href="cookie-policy.html">Cookie Policy</a>
+                    <a href="code-of-conduct.html">Code of Conduct</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="js/transitions.js"></script>
+    <script src="js/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Track mouse position for card hover effect
+        document.addEventListener('mousemove', function(e) {
+            const cards = document.querySelectorAll('.auth-card');
+            cards.forEach(card => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize AOS
+            if (typeof AOS !== 'undefined') {
+                AOS.init({
+                    duration: 800,
+                    easing: 'ease-in-out',
+                    once: true
+                });
+            }
+
+            // Back to top button
+            const backToTop = document.querySelector('.back-to-top');
+            
+            // Show/hide back to top button
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    backToTop.classList.add('show');
+                } else {
+                    backToTop.classList.remove('show');
+                }
+            });
+            
+            // Smooth scroll for back to top
+            backToTop.addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+
+            // Initialize particles.js with enhanced gold theme
+            if (typeof particlesJS !== 'undefined' && document.getElementById('particles-js')) {
+                particlesJS('particles-js', {
+                    particles: {
+                        number: { 
+                            value: 60, 
+                            density: { 
+                                enable: true, 
+                                value_area: 800 
+                            } 
+                        },
+                        color: { value: '#FFD700' },
+                        shape: { type: 'circle' },
+                        opacity: {
+                            value: 0.3,
+                            random: true,
+                            anim: { 
+                                enable: true, 
+                                speed: 1, 
+                                opacity_min: 0.1, 
+                                sync: false 
+                            }
+                        },
+                        size: {
+                            value: 3,
+                            random: true,
+                            anim: { 
+                                enable: true, 
+                                speed: 2, 
+                                size_min: 0.1, 
+                                sync: false 
+                            }
+                        },
+                        line_linked: {
+                            enable: true,
+                            distance: 150,
+                            color: '#DAA520',
+                            opacity: 0.2,
+                            width: 1
+                        },
+                        move: {
+                            enable: true,
+                            speed: 1,
+                            direction: 'none',
+                            random: true,
+                            straight: false,
+                            out_mode: 'out',
+                            bounce: false
+                        }
+                    },
+                    interactivity: {
+                        detect_on: 'canvas',
+                        events: {
+                            onhover: { 
+                                enable: true, 
+                                mode: 'grab' 
+                            },
+                            onclick: { 
+                                enable: true, 
+                                mode: 'push' 
+                            },
+                            resize: true
+                        }
+                    },
+                    retina_detect: true
+                });
+            }
+
+            // Form elements
+            const registerForm = document.getElementById('registerForm');
+            const firstNameInput = document.getElementById('firstName');
+            const lastNameInput = document.getElementById('lastName');
+            const emailInput = document.getElementById('email');
+            const passwordInput = document.getElementById('password');
+            const confirmPasswordInput = document.getElementById('confirmPassword');
+            const userTypeSelect = document.getElementById('userType');
+            const termsCheckbox = document.getElementById('terms');
+            const registerButton = document.getElementById('registerButton');
+            const successToast = document.getElementById('successToast');
+            const togglePassword = document.getElementById('togglePassword');
+            const toggleConfirmPassword = document.getElementById('toggleConfirmPassword');
+            const passwordStrength = document.getElementById('passwordStrength');
+            const passwordStrengthText = document.getElementById('passwordStrengthText');
+
+            // Toggle password visibility
+            const togglePasswordBtns = document.querySelectorAll('.password-toggle');
+            
+            togglePasswordBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const targetInput = document.getElementById(targetId);
+                    
+                    if (targetInput) {
+                        const type = targetInput.getAttribute('type') === 'password' ? 'text' : 'password';
+                        targetInput.setAttribute('type', type);
+                        this.innerHTML = type === 'password' ? '<i class="far fa-eye"></i>' : '<i class="far fa-eye-slash"></i>';
+                    }
+                });
+            });
+
+            passwordInput.addEventListener('input', function() {
+                const strengthMeter = document.getElementById('strengthMeter');
+                const strength = checkPasswordStrength(this.value);
+                
+                // Reset classes
+                strengthMeter.className = 'strength-meter';
+                
+                // Update strength meter
+                if (strength >= 75) {
+                    strengthMeter.classList.add('strength-very-strong');
+                } else if (strength >= 50) {
+                    strengthMeter.classList.add('strength-strong');
+                } else if (strength >= 25) {
+                    strengthMeter.classList.add('strength-medium');
+                } else if (this.value.length > 0) {
+                    strengthMeter.classList.add('strength-weak');
+                }
+                
+                // Validate password
+                validatePassword();
+            });
+            
+            // Check password strength
+            function checkPasswordStrength(password) {
+                let strength = 0;
+                
+                // Length check
+                if (password.length >= 8) strength += 25;
+                if (password.length >= 12) strength += 10;
+                
+                // Contains numbers
+                if (/\d/.test(password)) strength += 15;
+                
+                // Contains special characters
+                if (/[!@#$%^&*(),.?":{}|<>]/.test(password)) strength += 20;
+                
+                // Contains both lower and upper case
+                if (/[a-z]/.test(password) && /[A-Z]/.test(password)) strength += 20;
+                
+                // Contains both letters and numbers
+                if (/[a-zA-Z]/.test(password) && /\d/.test(password)) strength += 10;
+                
+                return Math.min(strength, 100); // Cap at 100
+            }
+            
+            // Page transition for navigation
+            document.querySelectorAll('a[href^="/"], a[href^="./"]').forEach(link => {
+                // Skip anchor links and external links
+                if (link.getAttribute('href').startsWith('#') || 
+                    (link.hostname && link.hostname !== window.location.hostname)) {
+                    return;
+                }
+                
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const href = this.getAttribute('href');
+                    
+                    // Add fade out class to body
+                    document.body.classList.add('fade-out');
+                    
+                    // Wait for fade out animation to complete
+                    setTimeout(() => {
+                        window.location.href = href;
+                    }, 500);
+                });
+            });
+
+            // Form validation
+            const form = document.getElementById('registerForm');
+            const inputs = form.querySelectorAll('input, select');
+            
+            // Add animation to form inputs on focus
+            inputs.forEach(input => {
+                input.addEventListener('focus', function() {
+                    this.parentNode.classList.add('focused');
+                });
+                
+                input.addEventListener('blur', function() {
+                    if (!this.value) {
+                        this.parentNode.classList.remove('focused');
+                    }
+                });
+                
+                // Check for pre-filled values
+                if (input.value) {
+                    input.parentNode.classList.add('focused');
+                }
+            });
+            
+            // Add input event listeners
+            inputs.forEach(input => {
+                // Remove error on input
+                input.addEventListener('input', function() {
+                    this.classList.remove('error');
+                    const errorElement = this.nextElementSibling;
+                    if (errorElement && errorElement.classList.contains('error-message')) {
+                        errorElement.style.display = 'none';
+                    }
+                });
+                
+                // Validate on blur
+                input.addEventListener('blur', function() {
+                    validateField(this);
+                });
+            });
+            
+            // Validate individual field
+            function validateField(field) {
+                let isValid = true;
+                const value = field.value.trim();
+                const fieldId = field.id;
+                const errorElement = document.getElementById(`${fieldId}Error`);
+                
+                // Reset error state
+                field.classList.remove('error');
+                if (errorElement) errorElement.style.display = 'none';
+                
+                // Required field validation
+                if (field.required && !value) {
+                    showError(field, errorElement, 'This field is required');
+                    return false;
+                }
+                
+                // Email validation
+                if (field.type === 'email' && value) {
+                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                    if (!emailRegex.test(value)) {
+                        showError(field, errorElement, 'Please enter a valid email address');
+                        return false;
+                    }
+                }
+                
+                // Password validation
+                if (fieldId === 'password' && value) {
+                    if (value.length < 8) {
+                        showError(field, errorElement, 'Password must be at least 8 characters long');
+                        return false;
+                    }
+                }
+                
+                // Confirm password validation
+                if (fieldId === 'confirmPassword' && value) {
+                    const password = document.getElementById('password').value;
+                    if (value !== password) {
+                        showError(field, errorElement, 'Passwords do not match');
+                        return false;
+                    }
+                }
+                
+                return true;
+            }
+            
+            // Validate password match
+            function validatePassword() {
+                const password = document.getElementById('password');
+                const confirmPassword = document.getElementById('confirmPassword');
+                const confirmPasswordError = document.getElementById('confirmPasswordError');
+                
+                if (password.value && confirmPassword.value && password.value !== confirmPassword.value) {
+                    showError(confirmPassword, confirmPasswordError, 'Passwords do not match');
+                    return false;
+                }
+                
+                return true;
+            }
+            
+            // Show error message
+            function showError(field, errorElement, message) {
+                field.classList.add('error');
+                if (errorElement) {
+                    errorElement.textContent = message;
+                    errorElement.style.display = 'block';
+                }
+            }
+            
+            // Check for event data in session storage on page load
+            document.addEventListener('DOMContentLoaded', function() {
+                const eventData = sessionStorage.getItem('selectedEvent');
+                if (eventData) {
+                    try {
+                        const event = JSON.parse(eventData);
+                        const eventInfoCard = document.getElementById('eventInfoCard');
+                        
+                        if (eventInfoCard) {
+                            // Show the event info card
+                            eventInfoCard.style.display = 'block';
+                            
+                            // Update event details
+                            if (event.name) {
+                                const titleElement = document.createElement('h4');
+                                titleElement.textContent = event.name;
+                                titleElement.style.marginTop = '0';
+                                titleElement.style.color = 'var(--gold-primary)';
+                                document.getElementById('eventDetails').prepend(titleElement);
+                            }
+                            
+                            if (event.date) {
+                                document.getElementById('eventDate').textContent = event.date;
+                            }
+                            
+                            if (event.time) {
+                                document.getElementById('eventTime').textContent = event.time;
+                            }
+                            
+                            // Store event data in hidden field
+                            document.getElementById('eventData').value = eventData;
+                        }
+                    } catch (e) {
+                        console.error('Error parsing event data:', e);
+                    }
+                }
+                
+                // Auto-fill email if user is logged in
+                const userEmail = localStorage.getItem('userEmail');
+                if (userEmail) {
+                    const emailInput = document.getElementById('email');
+                    if (emailInput) {
+                        emailInput.value = userEmail;
+                        emailInput.readOnly = true;
+                    }
+                }
+            });
+            
+            // Form submission
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Validate form
+                const isValid = validateForm();
+                
+                if (isValid) {
+                    // Show loading state
+                    submitButton.classList.add('btn-loading');
+                    submitButton.disabled = true;
+                    
+                    // Get form data
+                    const formData = {
+                        name: document.getElementById('fullName').value,
+                        email: document.getElementById('email').value,
+                        userType: document.getElementById('userType').value,
+                        eventData: document.getElementById('eventData').value
+                    };
+                    
+                    // Log the registration data (in a real app, you would send this to your server)
+                    console.log('Registration data:', formData);
+                    
+                    // Simulate form submission
+                    setTimeout(function() {
+                        // Show success toast
+                        successToast.classList.add('show');
+                        
+                        // Clear event data from session storage
+                        sessionStorage.removeItem('selectedEvent');
+                        
+                        // Redirect after delay
+                        setTimeout(function() {
+                            // If user came from an event, take them back to events section
+                            const urlParams = new URLSearchParams(window.location.search);
+                            const redirect = urlParams.get('redirect') || 'index.html';
+                            window.location.href = redirect;
+                        }, 1500);
+                    }, 1500);
+                }
+            });
+
+            function validateForm() {
+                let isValid = true;
+                
+                // Validate all fields
+                inputs.forEach(input => {
+                    if (!validateField(input)) {
+                        isValid = false;
+                    }
+                });
+                
+                // Validate password match
+                if (!validatePassword()) {
+                    isValid = false;
+                }
+                
+                return isValid;
+            }
+                    
+                    // Show success message (in a real app, you would redirect or show a success message)
+                    alert('Registration successful! Redirecting to login...');
+                    // window.location.href = 'login.html';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
